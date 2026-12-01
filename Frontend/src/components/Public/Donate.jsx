@@ -3,7 +3,7 @@ import useIntersection from "../../Insection"
 function Donate(){
     const ref = useIntersection();
     return(
-        <section id="donate" className="section-pad relative mt-20 pb-14 bg-donBGcOLOR">
+        <section id="donate" className="section-pad relative pb-14 bg-donBGcOLOR">
             <div ref={ref} className="hide mx-auto max-w-6xl px-6 gap-12 grid md:grid-cols-2 md:items-center">
                 <div className="relative">
                     <div className="absolute inset-0 z-0 rounded-[2rem] bg-gradient-to-br from-highlightBorderDetailsColor to-linksSelectedButtonColor blur-2xl"></div>

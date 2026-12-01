@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Mail, Phone, Send } from 'lucide-react';
 import useIntersection from '../../Insection';
 

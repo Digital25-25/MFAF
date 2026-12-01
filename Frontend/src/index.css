@@ -1,11 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Staatliches&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Times+New+Roman&display=swap');
 @import "tailwindcss";
 
 @theme{
     --font-staatliches: "Staatliches", sans-serif;
     --font-crimson: "Times New Roman", serif;
     --color-overAllBgColor: #F4F6FA;
+    --color-projBgColor: #E3E8FF;
     --color-donBGcOLOR: #E8EFFA;
     --color-highlightBorderDetailsColor: #D4AF37;
     --color-goldBlur: #d4af379e;
