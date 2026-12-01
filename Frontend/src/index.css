@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Staatliches&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Times+New+Roman&display=swap');
+@import "tailwindcss";
+
+@theme{
+    --font-staatliches: "Staatliches", sans-serif;
+    --font-crimson: "Times New Roman", serif;
+    --color-overAllBgColor: #F4F6FA;
+    --color-donBGcOLOR: #E8EFFA;
+    --color-highlightBorderDetailsColor: #D4AF37;
+    --color-goldBlur: #d4af379e;
+    --color-linksSelectedButtonColor: #009FE3;
+    --color-conBorder:#D5DEE8;
+    --color-smallAccentAndSpecialAnnouncementColor: #F32B16;
+    --color-mainBgNavigationFooterColor: #0B1F3A;
+}
+@layer utitilies{
+    .text-gradient-gold {
+        background: linear-gradient(to right, #D4AF37,#F5E6A8,#D4AF37);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .hero-gradient {
+        background: linear-gradient(to bottom,     rgba(18, 88, 180, 0.79), rgba(4, 59, 130, 0.783),
+    rgba(241, 241, 241, 0.7))
+    }
+    .footerBg {
+        background: radial-gradient(#0048e3, #3c75e6); 
+        background-color: #009FE3;
+    }
+}
+html{
+    scroll-behavior: smooth;
+}
+.divider-gold{
+    font-family: "Staatliches", sans-serif;
+    font-size: 18px;
+    color: #F4F6FA; 
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    color: #D4AF37;
+}
+.divider-gold::before{
+    content: "";
+    display: inline-block;
+    margin-right: 10px;
+    width: 50px;
+    border-top: 2px solid #D4AF37;
+    vertical-align: middle;
+}
+.divider-gold::after{
+    content: "";
+    display: inline-block;
+    margin-left: 10px;
+    width: 50px;
+    border-top: 2px solid #D4AF37;
+    vertical-align: middle;
+}
+.don{
+    background-color: #D4AF37;
+    background: linear-gradient(to right, #b89522, #e5c459);
+}
+.section-pad{
+    scroll-margin-top: 30px;
+    padding-top: 90px;
+}
+
+.hover-lift{
+    transition: all 0.2s ease-in-out;
+}
+.hover-lift:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 15px -3px rgba(149, 183, 229, 0.543);
+}
+.hide{
+    opacity: 0;
+}
+.reveal{
+    animation: anime 1.5s ease-in-out forwards;
+}
+@keyframes anime {
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
