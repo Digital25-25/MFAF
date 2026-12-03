@@ -1,9 +1,15 @@
-import { Check } from "lucide-react"
+import { Link } from "react-router-dom"
+import { Check, HandCoins, HouseHeart, Users } from "lucide-react"
 function Education(){
     return(
         <section id="education">
             <div className="relative pro-gradient text-overAllBgColor mb-20">
                 <div className="mx-auto max-w-6xl px-6 pb-15 pt-30">
+                    <div className="mb-5 flex justify-center gap-2 text-sm tracking-widest">
+                        <Link to="/#home">Home &gt;</Link>
+                        <Link to="/#project">Project  &gt;</Link>
+                        <Link to="/project/education" className="text-highlightBorderDetailsColor">Education Support</Link>
+                    </div>
                     <span className="divider-gold">EDUCATION</span>
                     <h1 className="font-semibold font-crimson text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-center leading-[1.05] text-center">Education <span className="text-highlightBorderDetailsColor italic">Support</span></h1>
                     <p className="text-base sm:text-lg tracking-widest text-center mx-auto max-w-2xl">Helping children and young poeple stay in school, learn with confidence and reach their full potential.</p>
@@ -52,17 +58,38 @@ function Education(){
                     </div>
 
                     <span className="project-divider mt-14">GALLERY</span>
-                    <h2 className="font-semibold font-crimson text-linksSelectedButtonColor text-3xl sm:text-4xl">Moments from the field</h2>
+                    <h2 className="font-semibold font-crimson text-linksSelectedButtonColor text-3xl sm:text-4xl mb-7">Moments from the field</h2>
 
-                    <div className="my-14 grid gap-3 lg:grid-cols-2">
-                        <div className="pro-gradient h-50 rounded-3xl"></div>
+                    <div className="md:mb-10 grid gap-3 lg:grid-cols-2">
+                        <div className="pro-gradient h-60 rounded-3xl"></div>
                         <div className=" flex gap-3">
-                            <div className="pro-gradient border h-50 w-full rounded-3xl"></div>
-                            <div className="pro-gradient h-50 w-full rounded-3xl"></div>
+                            <div className="pro-gradient border h-60 w-full rounded-3xl"></div>
+                            <div className="pro-gradient h-60 w-full rounded-3xl"></div>
                         </div>
                     </div>                    
                 </div>
-                <div className="md:col-span-3"></div>
+                <div className="md:col-span-3">
+                    <div className="pro-gradient py-5 px-8 rounded-3xl flex flex-col gap-4">
+                        <h1 className="font-crimson font-semibold text-overAllBgColor text-3xl">Support <span className="text-highlightBorderDetailsColor italic">Education Support</span></h1>
+                        <p className=" text-overAllBgColor text-sm tracking-widest leading-5">Your gift, big or small helps us reach more people through this project.</p>
+
+                        <Link to="/#donate" className="mt-5 text-center don px-7 py-4 font-bold rounded-full ">Donate</Link>
+                    </div>
+                    <div className="mt-5 bg-white py-5 px-8 rounded-3xl">
+                        <h1 className="font-bold font-crimson text-blue-900 text-2xl">Other projects</h1>
+                        <ul className="mt-5 flex flex-col gap-5 text-sm tracking-widest">
+                            <li className="text-gray-600 font-semibold flex items-center gap-3 hover:scale-105 transition-all"><span className="bg-amber-100 p-3 rounded-full bg-highlightBorderDetailsColor text-overAllBgColor"><Users /></span><Link to="#">Youth Mentorship </Link></li>
+                            <li className="text-gray-600 font-semibold flex items-center gap-3 hover:scale-105 transition-all border-t-2 border-t-gray-300 pt-4"><span className="bg-amber-100 p-3 rounded-full bg-highlightBorderDetailsColor text-overAllBgColor"><HandCoins /></span><Link to="#">Financial Assistance </Link></li>
+                            <li className="text-gray-600 font-semibold flex items-center gap-3 hover:scale-105 transition-all border-t-2 border-t-gray-300 pt-4"><span className="bg-amber-100 p-3 rounded-full bg-highlightBorderDetailsColor text-overAllBgColor"><HouseHeart /></span><Link to="#">Community Outreach </Link></li>
+                        </ul>
+                    </div>
+                    <div className="mt-5 mb-5 md:mb-0 bg-white py-5 px-8 rounded-3xl flex flex-col">
+                        <h1 className="font-bold font-crimson text-blue-900 text-2xl">Have a question?</h1>
+                        <p className="text-gray-500 mt-2">Want to partner with us or learn more about this project? We'd love to hear from you.</p>
+
+                        <Link to="/#contact" className="bg-linksSelectedButtonColor mt-5 p-5 rounded-4xl text-center font-bold text-overAllBgColor">Contact us</Link>
+                    </div>
+                </div>
             </div>            
           </section>
     )
