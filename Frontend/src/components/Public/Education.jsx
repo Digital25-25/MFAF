@@ -78,9 +78,9 @@ function Education(){
                     <div className="mt-5 bg-white py-5 px-8 rounded-3xl">
                         <h1 className="font-bold font-crimson text-blue-900 text-2xl">Other projects</h1>
                         <ul className="mt-5 flex flex-col gap-5 text-sm tracking-widest">
-                            <li className="text-gray-600 font-semibold flex items-center gap-3 hover:scale-105 transition-all"><span className="bg-amber-100 p-3 rounded-full bg-highlightBorderDetailsColor text-overAllBgColor"><Users /></span><Link to="#">Youth Mentorship </Link></li>
-                            <li className="text-gray-600 font-semibold flex items-center gap-3 hover:scale-105 transition-all border-t-2 border-t-gray-300 pt-4"><span className="bg-amber-100 p-3 rounded-full bg-highlightBorderDetailsColor text-overAllBgColor"><HandCoins /></span><Link to="#">Financial Assistance </Link></li>
-                            <li className="text-gray-600 font-semibold flex items-center gap-3 hover:scale-105 transition-all border-t-2 border-t-gray-300 pt-4"><span className="bg-amber-100 p-3 rounded-full bg-highlightBorderDetailsColor text-overAllBgColor"><HouseHeart /></span><Link to="#">Community Outreach </Link></li>
+                            <li className="text-gray-600 font-semibold flex items-center gap-3 hover:scale-105 transition-all"><span className="bg-amber-100 p-3 rounded-full bg-highlightBorderDetailsColor text-overAllBgColor"><Users /></span><Link to="/project/youth_mentorship">Youth Mentorship </Link></li>
+                            <li className="text-gray-600 font-semibold flex items-center gap-3 hover:scale-105 transition-all border-t-2 border-t-gray-300 pt-4"><span className="bg-amber-100 p-3 rounded-full bg-highlightBorderDetailsColor text-overAllBgColor"><HandCoins /></span><Link to="/project/financial_assistance">Financial Assistance </Link></li>
+                            <li className="text-gray-600 font-semibold flex items-center gap-3 hover:scale-105 transition-all border-t-2 border-t-gray-300 pt-4"><span className="bg-amber-100 p-3 rounded-full bg-highlightBorderDetailsColor text-overAllBgColor"><HouseHeart /></span><Link to="/project/community_outreach">Community Outreach </Link></li>
                         </ul>
                     </div>
                     <div className="mt-5 mb-5 md:mb-0 bg-white py-5 px-8 rounded-3xl flex flex-col">

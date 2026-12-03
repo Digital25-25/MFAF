@@ -34,7 +34,7 @@ function Project(){
                                 <span className="font-crimson font-bold text-3xl text-linksSelectedButtonColor">Youth Mentorship</span>
                                 <p className="mt-2 mb-9 text-sm text-gray-400 tracking-widest">Pairing young people with caring mentors who offer guidance, life skills and encouragement to help them find their path in life.</p>
 
-                                <Link to="project/mentorship" className="font-bold text-sm text-linksSelectedButtonColor">Learn more &rarr;</Link>
+                                <Link to="project/youth_mentorship" className="font-bold text-sm text-linksSelectedButtonColor">Learn more &rarr;</Link>
                             </div>
                         </div>
                         <div className="shadow-lg bg-white rounded-2xl ">
@@ -47,7 +47,7 @@ function Project(){
                                 <span className="font-crimson font-bold text-3xl text-linksSelectedButtonColor">Financial Assistance</span>
                                  <p className="mt-2 mb-9 text-sm text-gray-400 tracking-widest">Offering direct support to vulnerable familes during difficult times, helping them meet basic needs and move toward independence.</p>
 
-                                <Link to="project/assistance" className="font-bold text-sm text-linksSelectedButtonColor">Learn more &rarr;</Link>
+                                <Link to="project/financial_assistance" className="font-bold text-sm text-linksSelectedButtonColor">Learn more &rarr;</Link>
                             </div>
                         </div>
                         <div className="shadow-lg bg-white rounded-2xl ">
@@ -59,7 +59,7 @@ function Project(){
                                 <h3 className="my-3 font-medium font-staatliches text-highlightBorderDetailsColor">COMMUNITY</h3>
                                 <span className="font-crimson font-bold text-3xl text-linksSelectedButtonColor">Community Outreach</span>
                                  <p className="mt-2 mb-9 text-sm text-gray-400 tracking-widest">Organising food drives, health awareness and local outreach activities that bring essential support to the communities we serve.</p>
-                                <Link to="project/community" className="font-bold text-sm text-linksSelectedButtonColor">Learn more &rarr;</Link>
+                                <Link to="project/community_outreach" className="font-bold text-sm text-linksSelectedButtonColor">Learn more &rarr;</Link>
                             </div>
                         </div>
 
