@@ -17,7 +17,7 @@ function Nav(){
         <header className={`fixed inset-x-0 top-0 z-50 ${isClicked || isScrolled  ? "bg-overAllBgColor shadow-lg" : ""}`}>
             <div className={`relative flex justify-between items-center p-4 ${isScrolled && "py-2"} text-overAllBgColor`}>
                 <a href="#home" className="flex items-center">
-                    <img src="logo1.png" alt="Foundation Logo" className="w-18 h-15"/>
+                    <img src="/logo1.png" alt="Foundation Logo" className="w-18 h-15"/>
                     <div className="hidden sm:block leading-tight">
                         <h1 className={`text-lg font-staatliches -mb-2 ${isClicked || isScrolled ? "text-linksSelectedButtonColor" : ""}`}>My Friendly Advice Foundation</h1>
                         <p className="font-semibold text-highlightBorderDetailsColor">Empowering  .  Guiding  .  Inspiring</p>

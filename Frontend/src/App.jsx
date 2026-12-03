@@ -1,10 +1,16 @@
-import Public from "./components/Public/Public"
+import { Routes, Route } from "react-router-dom"
+import PublicLayout from "./components/Public/PublicLayout"
+import Home from "./components/Public/Home"
+import Education from "./components/Public/Education"
 
 function App(){
   return(
-   <div>
-    <Public />
-   </div>
+    <Routes>
+      <Route element={<PublicLayout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/project/education" element={<Education />} />
+      </Route>
+    </Routes>
   )
 }
 export default App

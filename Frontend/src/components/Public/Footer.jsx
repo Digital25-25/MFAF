@@ -9,7 +9,7 @@ function Footer(){
                 <div className="grid gap-10 md:grid-cols-4">
                     <div className="md:col-span-2">
                         <div className="flex items-center gap-3">
-                            <img src="logo1.png" alt="MFA Foundation" className="h-14 w-14 rounded-full object-cover" />
+                            <img src="/logo1.png" alt="MFA Foundation" className="h-14 w-14 rounded-full object-cover" />
                             <div>
                                 <div className="font-staatliches text-overAllBgColor text-2xl font-semi-bold">Hayat Foundation</div>
                                 <div className="text-sm uppercase tracking-[0.25em] text-highlightBorderDetailsColor font-medium">Empowering . Guiding . Inspiring</div>

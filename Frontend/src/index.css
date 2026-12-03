@@ -26,6 +26,10 @@
         background: linear-gradient(to bottom,     rgba(18, 88, 180, 0.79), rgba(4, 59, 130, 0.783),
     rgba(241, 241, 241, 0.7))
     }
+    .pro-gradient {
+        background: linear-gradient(to right, #02236b, #257fec);
+        background-color: #009FE3;
+    }
     .footerBg {
         background: radial-gradient(#0048e3, #3c75e6); 
         background-color: #009FE3;
@@ -35,7 +39,7 @@ html{
     scroll-behavior: smooth;
 }
 .divider-gold{
-    font-family: "Staatliches", sans-serif;
+    font-family: Staatliches, sans-serif;
     font-size: 18px;
     color: #F4F6FA; 
     display: flex;
@@ -48,7 +52,7 @@ html{
     display: inline-block;
     margin-right: 10px;
     width: 50px;
-    border-top: 2px solid #D4AF37;
+    border-top: 3px solid #D4AF37;
     vertical-align: middle;
 }
 .divider-gold::after{
@@ -56,7 +60,22 @@ html{
     display: inline-block;
     margin-left: 10px;
     width: 50px;
-    border-top: 2px solid #D4AF37;
+    border-top: 3px solid #D4AF37;
+    vertical-align: middle;
+}
+.project-divider{
+    font-family: Staatliches, sans-serif;
+    font-size: 18px;
+    color: #D4AF37;
+    display: flex;
+    align-items: center;
+}
+.project-divider::before{
+    content: "";
+    display: inline-block;
+    margin-right: 10px;
+    width: 30px;
+    border-top: 3px solid #D4AF37;
     vertical-align: middle;
 }
 .don{
